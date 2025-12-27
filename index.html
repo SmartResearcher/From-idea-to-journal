@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من الفكرة إلى المجلة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #0d3b66;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        header h1 {
+            font-size: 2.8em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        header p {
+            font-size: 1.3em;
+            margin-top: 15px;
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            margin: 10px;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: white;
+            background-color: #1e6091;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        nav a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            background-color: #16425b;
+        }
+        section {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+        section h2 {
+            color: #0d3b66;
+            font-size: 2.2em;
+            border-bottom: 3px solid #0d3b66;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+        section h3 {
+            color: #1e6091;
+            font-size: 1.6em;
+            margin-top: 25px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            background-color: #e9ecef;
+            margin: 12px 0;
+            padding: 18px;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        ul li:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        ul li a {
+            color: #0d3b66;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        ul li a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background-color: #0d3b66;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+        footer p {
+            margin: 0;
+            font-size: 1.1em;
+        }
+        .emoji {
+            font-size: 1.6em;
+            margin-right: 12px;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+            section {
+                padding: 18px;
+            }
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                margin: 8px 0;
+                padding: 12px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>من الفكرة إلى المجلة</h1>
+        <p>منصة بحثية تجمع مواقع وأدوات علمية مجانية، مرتبة حسب مراحل البحث العلمي، لمساعدة الباحث على الانتقال من الفكرة إلى النشر بسهولة ووضوح، وبأسلوب عملي غير تقليدي.</p>
+    </header>
+
+    <nav>
+        <a href="#stage1">1️⃣ اختيار الفكرة</a>
+        <a href="#stage2">2️⃣ مراجعة الأدبيات</a>
+        <a href="#stage3">3️⃣ جمع البيانات</a>
+        <a href="#stage4">4️⃣ التحليل</a>
+        <a href="#stage5">5️⃣ الكتابة والنشر</a>
+        <a href="#stage6">6️⃣ التحقق والجودة</a>
+        <a href="#stage7">7️⃣ النزاهة والأخلاقيات</a>
+        <a href="#stage8">8️⃣ ما قبل الإرسال</a>
+        <a href="#stage9">9️⃣ ما بعد النشر</a>
+        <a href="#stage10">🔟 التطوير المستقبلي</a>
+    </nav>
+
+    <section id="stage1">
+        <h2>1️⃣ مرحلة اختيار الفكرة البحثية</h2>
+        <h3><span class="emoji">❓</span>عن ماذا أبحث؟</h3>
+        <p><strong>هدف المرحلة:</strong></p>
+        <ul>
+            <li>اكتشاف مواضيع حديثة</li>
+            <li>معرفة ما تم بحثه وما لم يُبحث</li>
+            <li>توليد أفكار أصلية</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Google Scholar - <a href="https://scholar.google.com" target="_blank">https://scholar.google.com</a><br>استكشاف المواضيع والاتجاهات البحثية</li>
+            <li>2. Connected Papers - <a href="https://www.connectedpapers.com" target="_blank">https://www.connectedpapers.com</a><br>عرض شبكة أبحاث مرتبطة بورقة واحدة (ممتاز لاكتشاف أفكار)</li>
+            <li>3. OpenAlex - <a href="https://openalex.org" target="_blank">https://openalex.org</a><br>قاعدة بيانات مفتوحة للأبحاث والمؤلفين</li>
+            <li>4. ResearchGate - <a href="https://www.researchgate.net" target="_blank">https://www.researchgate.net</a><br>الاطلاع على ما يعمل عليه الباحثون حاليًا</li>
+            <li>5. CORE Discover - <a href="https://core.ac.uk" target="_blank">https://core.ac.uk</a><br>أبحاث مفتوحة الوصول</li>
+        </ul>
+    </section>
+
+    <section id="stage2">
+        <h2>2️⃣ مرحلة مراجعة الأدبيات</h2>
+        <h3><span class="emoji">❓</span>ماذا كُتب سابقًا؟</h3>
+        <p><strong>هدف المرحلة:</strong></p>
+        <ul>
+            <li>جمع الدراسات السابقة</li>
+            <li>فهم الإطار النظري</li>
+            <li>بناء الخلفية العلمية</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Semantic Scholar - <a href="https://www.semanticscholar.org" target="_blank">https://www.semanticscholar.org</a><br>محرك ذكي مع ملخصات تلقائية</li>
+            <li>2. CORE - <a href="https://core.ac.uk" target="_blank">https://core.ac.uk</a><br>ملايين الأبحاث المجانية PDF</li>
+            <li>3. PubMed Central (PMC) - <a href="https://www.ncbi.nlm.nih.gov/pmc" target="_blank">https://www.ncbi.nlm.nih.gov/pmc</a><br>أبحاث طبية مجانية</li>
+            <li>4. BASE - <a href="https://www.base-search.net" target="_blank">https://www.base-search.net</a><br>محرك أكاديمي ضخم مفتوح</li>
+            <li>5. DOAJ - <a href="https://doaj.org" target="_blank">https://doaj.org</a><br>مجلات علمية مفتوحة الوصول</li>
+            <li>6. Scinito - <a href="https://www.scinito.ai/" target="_blank">https://www.scinito.ai/</a><br>قاعدة بيانات علمية متنوعة</li>
+        </ul>
+    </section>
+
+    <section id="stage3">
+        <h2>3️⃣ مرحلة جمع البيانات</h2>
+        <h3><span class="emoji">❓</span>من أين أحصل على البيانات؟</h3>
+        <p><strong>هدف المرحلة:</strong></p>
+        <ul>
+            <li>تحميل بيانات جاهزة</li>
+            <li>إنشاء استبيانات</li>
+            <li>جمع بيانات مفتوحة</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Kaggle Datasets - <a href="https://www.kaggle.com/datasets" target="_blank">https://www.kaggle.com/datasets</a><br>مجموعات بيانات جاهزة</li>
+            <li>2. World Bank Open Data - <a href="https://data.worldbank.org" target="_blank">https://data.worldbank.org</a><br>بيانات اقتصادية واجتماعية</li>
+            <li>3. Data.gov - <a href="https://www.data.gov" target="_blank">https://www.data.gov</a><br>بيانات حكومية مفتوحة</li>
+            <li>4. Google Forms - <a href="https://forms.google.com" target="_blank">https://forms.google.com</a><br>إنشاء استبيانات مجانية</li>
+            <li>5. Our World in Data - <a href="https://ourworldindata.org" target="_blank">https://ourworldindata.org</a><br>بيانات عالمية موثوقة</li>
+        </ul>
+    </section>
+
+    <section id="stage4">
+        <h2>4️⃣ مرحلة التحليل</h2>
+        <h3><span class="emoji">❓</span>كيف أحلل البيانات؟</h3>
+        <p><strong>هدف المرحلة:</strong></p>
+        <ul>
+            <li>تحليل إحصائي</li>
+            <li>تحليل نوعي</li>
+            <li>تفسير النتائج</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>أدوات ومواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Jamovi - <a href="https://www.jamovi.org" target="_blank">https://www.jamovi.org</a><br>بديل مجاني لـ SPSS</li>
+            <li>2. R Project - <a href="https://www.r-project.org" target="_blank">https://www.r-project.org</a><br>تحليل إحصائي متقدم (مفتوح المصدر)</li>
+            <li>3. Python (Google Colab) - <a href="https://colab.research.google.com" target="_blank">https://colab.research.google.com</a><br>تحليل بيانات أونلاين بدون تثبيت</li>
+            <li>4. Excel Online - <a href="https://www.office.com" target="_blank">https://www.office.com</a><br>تحليل أساسي مجاني</li>
+            <li>5. JASP - <a href="https://jasp-stats.org" target="_blank">https://jasp-stats.org</a><br>إحصاء سهل بواجهة رسومية</li>
+        </ul>
+    </section>
+
+    <section id="stage5">
+        <h2>5️⃣ مرحلة الكتابة والنشر</h2>
+        <h3><span class="emoji">❓</span>كيف أكتب وأنشر البحث؟</h3>
+        <p><strong>هدف المرحلة:</strong></p>
+        <ul>
+            <li>كتابة البحث أكاديميًا</li>
+            <li>إدارة المراجع</li>
+            <li>اختيار مجلة مناسبة</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Overleaf - <a href="https://www.overleaf.com" target="_blank">https://www.overleaf.com</a><br>كتابة LaTeX أونلاين</li>
+            <li>2. Zotero - <a href="https://www.zotero.org" target="_blank">https://www.zotero.org</a><br>إدارة المراجع (مجاني)</li>
+            <li>3. Grammarly (الخطة المجانية) - <a href="https://www.grammarly.com" target="_blank">https://www.grammarly.com</a><br>تحسين اللغة الإنجليزية</li>
+            <li>4. DOAJ - <a href="https://doaj.org" target="_blank">https://doaj.org</a><br>مجلات نشر مجانية (Open Access)</li>
+            <li>5. Elsevier Journal Finder (مجاني) - <a href="https://journalfinder.elsevier.com" target="_blank">https://journalfinder.elsevier.com</a><br>اختيار مجلة مناسبة (الأداة مجانية)</li>
+        </ul>
+    </section>
+
+    <section id="stage6">
+        <h2>6️⃣ مرحلة التحقق والجودة العلمية</h2>
+        <h3><span class="emoji">❓</span>هل بحثي قوي ومنهجي؟</h3>
+        <p><strong>لماذا هذه المرحلة مهمة؟</strong> كثير من الأبحاث تُرفض بسبب:</p>
+        <ul>
+            <li>ضعف المنهجية</li>
+            <li>أخطاء إحصائية</li>
+            <li>صياغة غير دقيقة</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع وأدوات مجانية:</strong></p>
+        <ul>
+            <li>1. CONSORT Checklist - <a href="https://www.consort-statement.org" target="_blank">https://www.consort-statement.org</a><br>التحقق من جودة الدراسات التجريبية</li>
+            <li>2. PRISMA Statement - <a href="https://www.prisma-statement.org" target="_blank">https://www.prisma-statement.org</a><br>معايير المراجعات المنهجية</li>
+            <li>3. EQUATOR Network - <a href="https://www.equator-network.org" target="_blank">https://www.equator-network.org</a><br>إرشادات جودة البحث</li>
+            <li>4. StatCheck - <a href="https://statcheck.io" target="_blank">https://statcheck.io</a><br>فحص النتائج الإحصائية تلقائيًا</li>
+            <li>5. Research Checklist (Open Source) - <a href="https://osf.io" target="_blank">https://osf.io</a><br>قوائم تحقق مفتوحة</li>
+        </ul>
+    </section>
+
+    <section id="stage7">
+        <h2>7️⃣ مرحلة النزاهة والأخلاقيات</h2>
+        <h3><span class="emoji">❓</span>هل بحثي أخلاقي وخالٍ من المشاكل؟</h3>
+        <p><strong>الهدف:</strong></p>
+        <ul>
+            <li>تجنب الانتحال</li>
+            <li>احترام أخلاقيات البحث</li>
+            <li>حماية المشاركين</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. Plagiarism Checker by SmallSEOTools - <a href="https://smallseotools.com/plagiarism-checker" target="_blank">https://smallseotools.com/plagiarism-checker</a><br>فحص انتحال مجاني</li>
+            <li>2. COPE - <a href="https://publicationethics.org" target="_blank">https://publicationethics.org</a><br>أخلاقيات النشر العلمي</li>
+            <li>3. Creative Commons - <a href="https://creativecommons.org" target="_blank">https://creativecommons.org</a><br>التراخيص والاستخدام العادل</li>
+        </ul>
+    </section>
+
+    <section id="stage8">
+        <h2>8️⃣ مرحلة ما قبل الإرسال (Pre-Submission)</h2>
+        <h3><span class="emoji">❓</span>هل بحثي جاهز للإرسال؟</h3>
+        <p><strong>الهدف:</strong></p>
+        <ul>
+            <li>تنسيق البحث</li>
+            <li>التأكد من المتطلبات</li>
+            <li>تقليل الرفض</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>أدوات مجانية:</strong></p>
+        <ul>
+            <li>1. Elsevier Author Checklist - <a href="https://www.elsevier.com/authors/tools-and-resources" target="_blank">https://www.elsevier.com/authors/tools-and-resources</a></li>
+            <li>2. Springer Author Guidelines - <a href="https://www.springer.com/gp/authors-editors" target="_blank">https://www.springer.com/gp/authors-editors</a></li>
+            <li>3. Paper Formatting Templates (Overleaf) - <a href="https://www.overleaf.com/gallery" target="_blank">https://www.overleaf.com/gallery</a></li>
+            <li>4. Academic Phrasebank - <a href="https://www.phrasebank.manchester.ac.uk" target="_blank">https://www.phrasebank.manchester.ac.uk</a><br>عبارات أكاديمية جاهزة</li>
+        </ul>
+    </section>
+
+    <section id="stage9">
+        <h2>9️⃣ مرحلة ما بعد النشر</h2>
+        <h3><span class="emoji">❓</span>كيف أنشر وأروّج لبحثي؟</h3>
+        <p><strong>الهدف:</strong></p>
+        <ul>
+            <li>زيادة الاستشهادات</li>
+            <li>انتشار البحث</li>
+            <li>بناء سمعة الباحث</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>مواقع مجانية:</strong></p>
+        <ul>
+            <li>1. ResearchGate - <a href="https://www.researchgate.net" target="_blank">https://www.researchgate.net</a></li>
+            <li>2. Academia.edu (مجاني جزئيًا) - <a href="https://www.academia.edu" target="_blank">https://www.academia.edu</a></li>
+            <li>3. Google Scholar Profile - <a href="https://scholar.google.com" target="_blank">https://scholar.google.com</a></li>
+            <li>4. ORCID - <a href="https://orcid.org" target="_blank">https://orcid.org</a><br>هوية رقمية للباحث</li>
+            <li>5. Zenodo - <a href="https://zenodo.org" target="_blank">https://zenodo.org</a><br>نشر البحث كـ Open Access</li>
+        </ul>
+    </section>
+
+    <section id="stage10">
+        <h2>🔟 مرحلة التطوير المستقبلي للباحث</h2>
+        <h3><span class="emoji">❓</span>كيف أطور نفسي كباحث؟</h3>
+        <p><strong>الهدف:</strong></p>
+        <ul>
+            <li>تحسين مهارات البحث</li>
+            <li>تعلم أدوات جديدة</li>
+            <li>بناء مسار أكاديمي</li>
+        </ul>
+        <p><strong><span class="emoji">🌐</span>موارد مجانية:</strong></p>
+        <ul>
+            <li>1. Coursera (دورات مجانية مع تدقيق) - <a href="https://www.coursera.org" target="_blank">https://www.coursera.org</a></li>
+            <li>2. edX - <a href="https://www.edx.org" target="_blank">https://www.edx.org</a></li>
+            <li>3. MIT OpenCourseWare - <a href="https://ocw.mit.edu" target="_blank">https://ocw.mit.edu</a></li>
+            <li>4. Research Skills – Nature Masterclasses - <a href="https://www.nature.com/naturecareers" target="_blank">https://www.nature.com/naturecareers</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>تصميم وتنظيم: الأستاذ الدكتور أحمد شاكر العلاق - 2026</p>
+    </footer>
+
+</body>
+</html>
